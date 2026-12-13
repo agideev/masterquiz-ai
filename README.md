@@ -21,6 +21,16 @@
 - **Lucide Icons** – Modern and lightweight interface icons.
 - **Groq API** – AI-powered question generation using fast LLM inference.
 
+## 📋 Requirements
+
+Before installing Masterquiz AI, make sure you have:
+
+- **PHP** – Required to run the backend.
+- **Apache Web Server** – Required to serve the application locally.
+- **XAMPP or Laragon** – A local development environment with Apache and PHP.
+- **Groq API Key** – Required for AI-powered question generation.
+- **Web Browser** – Chrome, Firefox, Edge, or another modern browser.
+
 ## 🤖 Groq API
 
 Masterquiz AI uses the **[Groq API](https://groq.com/)** to generate quiz questions through large language models (LLMs).
@@ -42,19 +52,36 @@ The project uses the following model:
 
 ## 🚀 Installation
 
-### 1. Clone the repository
+### 1. Install a local server
+
+Download and install one of the following:
+
+- [XAMPP](https://www.apachefriends.org/)
+- [Laragon](https://laragon.org/)
+
+Make sure Apache and PHP are installed and configured.
+
+### 2. Clone the repository
 
 ```bash
-git clone https://github.com/agideev/masterquiz-ai.git
+git clone https://github.com/agideev/masterquiz.git
 ```
 
-### 2. Navigate to the project directory
+### 3. Move the project into your server directory
 
-```bash
-cd masterquiz
+For XAMPP, place the project inside:
+
+```text
+C:\xampp\htdocs\masterquiz
 ```
 
-### 3. Configure environment variables
+For Laragon, place it inside:
+
+```text
+C:\laragon\www\masterquiz
+```
+
+### 4. Configure environment variables
 
 Create a `.env` file in the project root directory.
 
@@ -69,21 +96,23 @@ GROQ_MODEL=openai/gpt-oss-120b
 
 Replace `gsk_your_api_key_here` with your actual Groq API key.
 
-### 4. Run the project
+### 5. Start the server
 
-Place the project inside your local web server directory (for example, `htdocs` if you are using XAMPP).
+Open XAMPP or Laragon and start the Apache service.
 
-Start Apache and open your browser:
+### 6. Access Masterquiz AI
+
+Open your browser and navigate to:
 
 **http://localhost/masterquiz/**
 
 You're ready to use Masterquiz AI!
 
-## 📁 Project Configuration
+## 🔐 Security
 
-Make sure your `.env` file is properly configured before generating questions.
-
-**Important:** Never commit your actual `.env` file or expose your API key publicly. Keep your credentials private.
+- Never commit your actual `.env` file.
+- Never expose your Groq API key publicly.
+- Keep your API credentials private.
 
 ## 🤝 Contributing
 
