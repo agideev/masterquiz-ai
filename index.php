@@ -246,7 +246,7 @@
         <footer class="mt-8 mb-4 text-center">
             <div class="flex flex-col items-center gap-3">
                 <div class="flex gap-4 items-center">
-                    <a href="https://github.com/agideev" target="_blank" class="flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">
+                    <a href="https://agideev.github.io/portfolio/" target="_blank" class="flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-blue-600 transition-colors">
                         <i data-lucide="globe" class="w-4 h-4"></i>
                         Meu Portfólio
                     </a>
