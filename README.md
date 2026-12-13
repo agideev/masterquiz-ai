@@ -45,7 +45,7 @@ The project uses the following model:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/agideev/masterquiz.git
+git clone https://github.com/agideev/masterquiz-ai.git
 ```
 
 ### 2. Navigate to the project directory
